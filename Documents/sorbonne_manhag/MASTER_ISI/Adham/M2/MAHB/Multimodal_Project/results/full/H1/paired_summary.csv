@@ -1,0 +1,3 @@
+condition,control,candidate,mean,std,count
+image noise,Scratch,Frozen CLIP,0.033333333333333805,0.057735026918969555,3
+wrong caption,Scratch,Frozen CLIP,-11.300000000000002,1.2932517156377434,3

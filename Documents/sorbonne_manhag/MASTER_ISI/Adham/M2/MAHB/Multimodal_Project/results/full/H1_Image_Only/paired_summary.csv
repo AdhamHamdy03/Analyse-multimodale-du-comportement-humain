@@ -1,0 +1,2 @@
+condition,control,candidate,mean,std,count
+image noise,Scratch Image Only,Frozen CLIP Image Only,-0.9166666666666666,0.9251126057585286,3

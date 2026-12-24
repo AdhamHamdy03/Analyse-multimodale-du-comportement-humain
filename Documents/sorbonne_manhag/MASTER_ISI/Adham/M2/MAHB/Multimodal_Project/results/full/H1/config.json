@@ -1,0 +1,23 @@
+{
+  "quick": false,
+  "batch_size": 16,
+  "lr": 0.003,
+  "data_seed": 0,
+  "corruption_seed": 42,
+  "n": 5000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 12,
+  "resolution": 224,
+  "scenario": "E",
+  "levels": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "clip": "ViT-B-32/openai"
+}

@@ -1,0 +1,55 @@
+seed,model,condition,level,accuracy_pct,drop_pp,predicted_0,predicted_1
+0,Scratch,clean,0.0,78.9,0.0,481,519
+0,Frozen CLIP,clean,0.0,77.0,0.0,400,600
+1,Scratch,clean,0.0,78.5,0.0,487,513
+1,Frozen CLIP,clean,0.0,77.10000000000001,0.0,571,429
+2,Scratch,clean,0.0,76.9,0.0,591,409
+2,Frozen CLIP,clean,0.0,77.0,0.0,400,600
+0,Scratch,image noise,0.25,78.8,0.10000000000000853,482,518
+0,Frozen CLIP,image noise,0.25,77.0,0.0,400,600
+1,Scratch,image noise,0.25,78.4,0.09999999999999432,490,510
+1,Frozen CLIP,image noise,0.25,77.0,0.10000000000000853,572,428
+2,Scratch,image noise,0.25,76.9,0.0,591,409
+2,Frozen CLIP,image noise,0.25,77.0,0.0,400,600
+0,Scratch,image noise,0.5,78.8,0.10000000000000853,480,520
+0,Frozen CLIP,image noise,0.5,77.0,0.0,400,600
+1,Scratch,image noise,0.5,78.3,0.20000000000000284,491,509
+1,Frozen CLIP,image noise,0.5,76.9,0.20000000000000284,577,423
+2,Scratch,image noise,0.5,76.9,0.0,591,409
+2,Frozen CLIP,image noise,0.5,77.0,0.0,400,600
+0,Scratch,image noise,0.75,78.8,0.10000000000000853,480,520
+0,Frozen CLIP,image noise,0.75,77.0,0.0,400,600
+1,Scratch,image noise,0.75,78.3,0.20000000000000284,491,509
+1,Frozen CLIP,image noise,0.75,76.8,0.30000000000001137,572,428
+2,Scratch,image noise,0.75,76.9,0.0,591,409
+2,Frozen CLIP,image noise,0.75,77.0,0.0,400,600
+0,Scratch,image noise,1.0,78.7,0.20000000000000284,481,519
+0,Frozen CLIP,image noise,1.0,77.0,0.0,400,600
+1,Scratch,image noise,1.0,78.10000000000001,0.3999999999999915,495,505
+1,Frozen CLIP,image noise,1.0,76.7,0.4000000000000057,567,433
+2,Scratch,image noise,1.0,76.9,0.0,591,409
+2,Frozen CLIP,image noise,1.0,77.0,0.0,400,600
+0,Scratch,wrong caption,0.25,77.4,1.5,484,516
+0,Frozen CLIP,wrong caption,0.25,67.60000000000001,9.399999999999991,380,620
+1,Scratch,wrong caption,0.25,77.10000000000001,1.3999999999999915,487,513
+1,Frozen CLIP,wrong caption,0.25,69.39999999999999,7.700000000000017,560,440
+2,Scratch,wrong caption,0.25,76.2,0.7000000000000028,562,438
+2,Frozen CLIP,wrong caption,0.25,67.60000000000001,9.399999999999991,380,620
+0,Scratch,wrong caption,0.5,75.8,3.1000000000000085,500,500
+0,Frozen CLIP,wrong caption,0.5,58.699999999999996,18.300000000000004,373,627
+1,Scratch,wrong caption,0.5,75.5,3.0,497,503
+1,Frozen CLIP,wrong caption,0.5,60.6,16.500000000000007,556,444
+2,Scratch,wrong caption,0.5,74.8,2.1000000000000085,548,452
+2,Frozen CLIP,wrong caption,0.5,58.699999999999996,18.300000000000004,373,627
+0,Scratch,wrong caption,0.75,73.6,5.300000000000011,516,484
+0,Frozen CLIP,wrong caption,0.75,50.3,26.700000000000003,397,603
+1,Scratch,wrong caption,0.75,73.3,5.200000000000003,507,493
+1,Frozen CLIP,wrong caption,0.75,51.2,25.900000000000006,578,422
+2,Scratch,wrong caption,0.75,73.4,3.5,528,472
+2,Frozen CLIP,wrong caption,0.75,50.3,26.700000000000003,397,603
+0,Scratch,wrong caption,1.0,72.3,6.6000000000000085,527,473
+0,Frozen CLIP,wrong caption,1.0,42.0,35.0,406,594
+1,Scratch,wrong caption,1.0,72.1,6.400000000000006,513,487
+1,Frozen CLIP,wrong caption,1.0,43.4,33.70000000000001,592,408
+2,Scratch,wrong caption,1.0,73.4,3.5,506,494
+2,Frozen CLIP,wrong caption,1.0,42.0,35.0,406,594

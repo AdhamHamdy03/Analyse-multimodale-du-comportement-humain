@@ -1,0 +1,7 @@
+condition,seed,benefit_pp,control,candidate
+image noise,0,0.10000000000000853,Scratch,Frozen CLIP
+image noise,1,-7.105427357601002e-15,Scratch,Frozen CLIP
+image noise,2,0.0,Scratch,Frozen CLIP
+wrong caption,0,-11.549999999999994,Scratch,Frozen CLIP
+wrong caption,1,-9.900000000000016,Scratch,Frozen CLIP
+wrong caption,2,-12.449999999999992,Scratch,Frozen CLIP

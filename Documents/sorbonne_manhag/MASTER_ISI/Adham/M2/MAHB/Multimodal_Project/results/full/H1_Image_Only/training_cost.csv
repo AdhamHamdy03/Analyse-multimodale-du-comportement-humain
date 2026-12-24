@@ -1,0 +1,7 @@
+seed,model,dropout,trainable,train_seconds,best_epoch
+0,Scratch Image Only,0.0,11649,214.6205311250087,10
+0,Frozen CLIP Image Only,0.0,18593,1.0690513329900568,12
+1,Scratch Image Only,0.0,11649,214.64134908400592,9
+1,Frozen CLIP Image Only,0.0,18593,1.020569375003106,12
+2,Scratch Image Only,0.0,11649,220.35488179199456,12
+2,Frozen CLIP Image Only,0.0,18593,1.0417450410022866,3
